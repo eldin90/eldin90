@@ -36,10 +36,10 @@ Machine-readable stats: [`stats.json`](./stats.json)
     "github_organization": "https://github.com/Eldin-Turkic"
   },
   "note": "Most of my GitHub repositories are private, as they contain personal projects, freelance work, experimental ideas, educational material, or software built for companies that cannot be publicly released. However, all activity graphs and stats reflect contributions from both public and private repositories, as I’ve enabled full access for GitHub insights.",
-  "updated_at": "2026-12-28T08:57:59+00:00",
+  "updated_at": "2026-12-29T08:54:40+00:00",
   "total_contributions": 89231,
   "total_contributions_range": "2015-07-16 - Present",
-  "current_streak": 1,
+  "current_streak": 0,
   "current_streak_range": null,
   "longest_streak": 362,
   "longest_streak_range": "2025-03-28 -",
